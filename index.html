@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Playable Dart Gesture Game</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Latest MediaPipe Tasks Vision Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@latest/vision_bundle.mjs" crossorigin="anonymous"></script>
+</head>
+<body>
+    <video id="webcam" autoplay playsinline muted></video>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <div id="score">Score: 0 | Gesture: Hold hand</div>
+    <div id="instructions">Swipe right to throw! Fist for power. Palm to reset.</div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

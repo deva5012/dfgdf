@@ -1,0 +1,5 @@
+body { margin: 0; background: #111; color: lime; font-family: Arial; overflow: hidden; }
+#webcam { position: absolute; top: 10px; right: 10px; width: 320px; height: 240px; border: 2px solid lime; }
+#gameCanvas { display: block; margin: 0 auto; border: 3px solid lime; background: linear-gradient(skyblue, green); }
+#score { position: absolute; top: 10px; left: 10px; font-size: 24px; font-weight: bold; }
+#instructions { position: absolute; bottom: 10px; left: 10px; font-size: 16px; }
